@@ -1,3 +1,1 @@
 # mytips
-# mytips
-# mytips
